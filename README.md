@@ -7,8 +7,6 @@ Backend-focused Full Stack Developer based in Kerala, India. Experienced in buil
 - 🌍 Based in Kerala, India
 - 💼 Portfolio: [sayyidmarvanvt.vercel.app](https://vercel.app)
 - ✉️ Contact: [sayyidmarvanvt@gmail.com](mailto:sayyidmarvanvt@gmail.com)
-- 🛠️ Currently building: **Call2CRM** — an AI-assisted call-to-lead extraction workflow with human-in-the-loop validation
-
 ### Tech Stack
 
 <p align="left">
